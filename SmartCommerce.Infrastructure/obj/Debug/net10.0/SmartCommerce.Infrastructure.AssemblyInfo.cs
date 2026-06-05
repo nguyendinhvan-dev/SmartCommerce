@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SmartCommerce.Infrastructure")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a0388007dceacfa491d29611086a210da981da06")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+92f96c6e3cfbae4fb07d71d60710daaa90493458")]
 [assembly: System.Reflection.AssemblyProductAttribute("SmartCommerce.Infrastructure")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SmartCommerce.Infrastructure")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
