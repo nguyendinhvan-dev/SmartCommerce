@@ -1,0 +1,52 @@
+version: '3.8'
+
+services:
+  smartcommerce-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "5132:80"
+      - "7038:443"
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Production
+      - ConnectionStrings__DefaultConnection=Server=sqlserver;Database=SmartCommerceDb;User Id=sa;Password=YourStrong@Password;TrustServerCertificate=True;MultipleActiveResultSets=true
+      - ConnectionStrings__Redis=redis:6379
+      - Jwt__Key=YourSuperSecretKeyThatIsAtLeast32CharactersLong!
+      - Jwt__Issuer=SmartCommerce
+      - Jwt__Audience=SmartCommerceUsers
+      - Jwt__ExpirationHours=24
+    depends_on:
+      - sqlserver
+      - redis
+    networks:
+      - smartcommerce-network
+
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    environment:
+      - ACCEPT_EULA=Y
+      - SA_PASSWORD=YourStrong@Password
+    ports:
+      - "1433:1433"
+    volumes:
+      - sqlserver-data:/var/opt/mssql
+    networks:
+      - smartcommerce-network
+
+  redis:
+    image: redis:latest
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis-data:/data
+    networks:
+      - smartcommerce-network
+
+volumes:
+  sqlserver-data:
+  redis-data:
+
+networks:
+  smartcommerce-network:
+    driver: bridge
