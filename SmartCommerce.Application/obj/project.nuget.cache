@@ -1,0 +1,27 @@
+{
+  "version": 2,
+  "dgSpecHash": "E+cZzx1j3v8=",
+  "success": true,
+  "projectFilePath": "D:\\Nam_3\\SmartCommerce\\SmartCommerce.Application\\SmartCommerce.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\T&T Center\\.nuget\\packages\\automapper\\12.0.1\\automapper.12.0.1.nupkg.sha512",
+    "C:\\Users\\T&T Center\\.nuget\\packages\\bcrypt.net-next\\4.2.0\\bcrypt.net-next.4.2.0.nupkg.sha512",
+    "C:\\Users\\T&T Center\\.nuget\\packages\\fluentvalidation\\12.1.1\\fluentvalidation.12.1.1.nupkg.sha512",
+    "C:\\Users\\T&T Center\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.8\\microsoft.extensions.dependencyinjection.abstractions.10.0.8.nupkg.sha512",
+    "C:\\Users\\T&T Center\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\10.0.8\\microsoft.extensions.logging.abstractions.10.0.8.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "Package 'AutoMapper' 12.0.1 has a known high severity vulnerability, https://github.com/advisories/GHSA-rvv3-g6hj-g44x",
+      "projectPath": "D:\\Nam_3\\SmartCommerce\\SmartCommerce.Application\\SmartCommerce.Application.csproj",
+      "warningLevel": 1,
+      "filePath": "D:\\Nam_3\\SmartCommerce\\SmartCommerce.Application\\SmartCommerce.Application.csproj",
+      "libraryId": "AutoMapper",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}
