@@ -1,0 +1,12 @@
+D:\Nam_3\SmartCommerce\SmartCommerce.Domain\bin\Debug\net10.0\SmartCommerce.Domain.deps.json
+D:\Nam_3\SmartCommerce\SmartCommerce.Domain\bin\Debug\net10.0\SmartCommerce.Domain.dll
+D:\Nam_3\SmartCommerce\SmartCommerce.Domain\bin\Debug\net10.0\SmartCommerce.Domain.pdb
+D:\Nam_3\SmartCommerce\SmartCommerce.Domain\obj\Debug\net10.0\SmartCommerce.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Nam_3\SmartCommerce\SmartCommerce.Domain\obj\Debug\net10.0\SmartCommerce.Domain.AssemblyInfoInputs.cache
+D:\Nam_3\SmartCommerce\SmartCommerce.Domain\obj\Debug\net10.0\SmartCommerce.Domain.AssemblyInfo.cs
+D:\Nam_3\SmartCommerce\SmartCommerce.Domain\obj\Debug\net10.0\SmartCommerce.Domain.csproj.CoreCompileInputs.cache
+D:\Nam_3\SmartCommerce\SmartCommerce.Domain\obj\Debug\net10.0\SmartCommerce.Domain.sourcelink.json
+D:\Nam_3\SmartCommerce\SmartCommerce.Domain\obj\Debug\net10.0\SmartCommerce.Domain.dll
+D:\Nam_3\SmartCommerce\SmartCommerce.Domain\obj\Debug\net10.0\refint\SmartCommerce.Domain.dll
+D:\Nam_3\SmartCommerce\SmartCommerce.Domain\obj\Debug\net10.0\SmartCommerce.Domain.pdb
+D:\Nam_3\SmartCommerce\SmartCommerce.Domain\obj\Debug\net10.0\ref\SmartCommerce.Domain.dll
